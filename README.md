@@ -2,7 +2,6 @@
 
 Projeto de análise de dados e modelagem relacional aplicado ao mercado de relógios.
 
-[![Abrir no Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nicolaswischral-coder/watch-market-intelligence/blob/main/notebooks/Watch_Market_Intelligence.ipynb)
 
 ## Sobre o projeto
 
@@ -67,7 +66,6 @@ Os preços são valores anunciados na base, não vendas confirmadas. A moeda ori
 
 ## Arquivos
 
-- [`notebooks/Watch_Market_Intelligence.ipynb`](notebooks/Watch_Market_Intelligence.ipynb): notebook completo.
 - [`sql/modelo_logico_postgresql.sql`](sql/modelo_logico_postgresql.sql): criação do schema e das tabelas.
 - [`sql/consultas_watch_market_intelligence.sql`](sql/consultas_watch_market_intelligence.sql): dez consultas de análise.
 - [`sql/evidencias_implementacao_postgresql.sql`](sql/evidencias_implementacao_postgresql.sql): consultas para validar versão do PostgreSQL, tabelas, restrições e carga.
