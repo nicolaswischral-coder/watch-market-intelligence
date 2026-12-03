@@ -1,0 +1,23 @@
+# Dataset original e arquivos processados
+data/raw/
+data/processed/
+*.csv
+*.zip
+*.dump
+*.backup
+
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python e Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
